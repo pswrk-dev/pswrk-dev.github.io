@@ -1,0 +1,25 @@
+.. |logo| image:: ../_static/icons/examples.png
+   :height: 50px
+
+|logo| Examples Gallery
+=======================
+
+This section provides practical scripts demonstrating how to use NXSL modules.
+
+Each example page includes:
+
+- a short description of the goal,
+- the code,
+- and execution notes.
+
+.. toctree::
+   :maxdepth: 1
+   :caption: Example Scripts
+
+   ex000
+   ex001
+   ex002
+   ex003
+   ex004
+   ex005  
+

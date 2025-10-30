@@ -1,0 +1,43 @@
+01 – Create and Style a Square
+==============================
+
+**Goal**  
+This example demonstrates how to create a simple square geometry in NX using a
+custom function from the *snippets* library and apply a display style to it.
+
+**Description**  
+The script:
+
+- initializes the NX environment through :class:`~nxsl.core.nx_handler.NXHandler`;
+- creates a square using :func:`examples.snippets.square.create_square`;
+- applies visual attributes (color, width, style) via
+  :func:`~nxsl.tools.display_utils.apply_display_style`;
+- updates the model to make the geometry visible in NX.
+
+**Used modules**
+- :mod:`nxsl.core.nx_handler`
+- :mod:`nxsl.tools.display_utils`
+- :mod:`examples.snippets.square`
+- :mod:`NXOpen` (native NX API)
+
+**Code**
+
+.. literalinclude:: ../../examples/ex001.py
+   :language: python
+   :linenos:
+   :caption: ex001.py
+
+**How to run**
+
+This example must be executed from NX through the main launcher.
+
+1. Open NX.
+2. Run the launcher script located at the root of the NXSL project (e.g. ``run_example.py``).
+3. When prompted, select the example file ``ex001.py``.
+4. The launcher will import and execute the script inside NX.
+
+**Expected output**
+
+- A square of size 30.0 is created at position (0.0, 50.0, 0.0).  
+- The lines appear in dark gray, with a centerline style and thick width.  
+- The operation is safely wrapped in an NX undo mark named *"ex001: Start"*.

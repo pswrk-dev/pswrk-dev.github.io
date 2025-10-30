@@ -1,0 +1,17 @@
+.. |logo| image:: ../_static/icons/ui.png
+   :height: 50px
+
+|logo| UI Module
+================
+
+The **ui** package manages user interactions and visual feedback in NX.  
+It provides high-level interfaces for user selection, messaging, 
+and interactive workflows.
+
+- **ui_manager** centralizes NX UI operations, such as prompting the user 
+  to select objects, displaying messages, or managing interactive tools.
+
+.. automodule:: nxsl.ui.ui_manager
+   :members:
+   :undoc-members:
+   :show-inheritance:

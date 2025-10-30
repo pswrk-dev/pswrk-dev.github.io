@@ -1,0 +1,46 @@
+03 – Lines Connected to a Spline
+================================
+
+**Goal**  
+This example demonstrates how to create a spline and connect lines to it using geometric
+construction functions provided by NXSL.
+
+**Description**  
+The script:
+
+- initializes the NX environment via :class:`~nxsl.core.nx_handler.NXHandler`;
+- builds an isolated spline from several :class:`NXOpen.Point3d` objects;
+- creates multiple lines that start or end on the spline using geometric utilities;
+- applies different display styles (color, line width) to enhance visualization;
+- and updates the NX model.
+
+**Used modules**
+- :mod:`nxsl.core.nx_handler`
+- :mod:`nxsl.tools.display_utils`
+- :mod:`nxsl.tools.nx_utils`
+- :mod:`NXOpen` (native NX API)
+
+**Code**
+
+.. literalinclude:: ../../examples/ex003.py
+   :language: python
+   :linenos:
+   :caption: ex003.py
+
+**How to run**
+
+This example must be executed from NX through the main launcher.
+
+1. Open NX.
+2. Run the launcher script located at the root of the NXSL project (e.g. ``run_example.py``).
+3. When prompted, select the example file ``ex003.py``.
+4. The launcher imports and executes the script inside NX.
+
+**Expected output**
+
+- A spline named **C1** is created through five defined points.
+- Two lines (**s1**, **s2**) are drawn from opposite sides and tangent to the spline.
+- A third line (**s3**) passes through a point located at **50%** of the spline’s length.
+- The lines are displayed in blue, red, and green respectively, each with distinct thickness.
+- The operation completes with the NX model updated.
+

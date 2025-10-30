@@ -1,0 +1,47 @@
+.. |logo| image:: ../_static/icons/tools.png
+   :height: 50px
+
+|logo| Tools Package
+====================
+
+The **tools** package provides helper functions for numerical operations,
+vector algebra, geometry analysis, and display customization in NX.
+
+It contains several independent utility scripts:
+
+- **display_utils** — manages display properties such as color and line width.
+- **geometry_analysis** — offers analytical tools for geometry (length, distance, angles, etc.).
+- **nx_utils** — general NX-related helper functions for model manipulation.
+- **vector_utils** — vector mathematics and coordinate system utilities.
+
+Display Utils
+-------------
+
+.. automodule:: nxsl.tools.display_utils
+   :members:
+   :undoc-members:
+   :show-inheritance:
+
+Geometry Analysis
+-----------------
+
+.. automodule:: nxsl.tools.geometry_analysis
+   :members:
+   :undoc-members:
+   :show-inheritance:
+
+NX Utilities
+------------
+
+.. automodule:: nxsl.tools.nx_utils
+   :members:
+   :undoc-members:
+   :show-inheritance:
+
+Vector Utils
+------------
+
+.. automodule:: nxsl.tools.vector_utils
+   :members:
+   :undoc-members:
+   :show-inheritance:

@@ -1,0 +1,44 @@
+02 – String Art on a Circle
+===========================
+
+**Goal**  
+This example demonstrates how to generate a *string art* pattern arranged along a circular path.
+
+**Description**  
+The script:
+
+- initializes the NX environment via :class:`~nxsl.core.nx_handler.NXHandler`;
+- calls the custom function :func:`examples.snippets.string_art_circle.string_art_circle`
+  to draw a network of lines connecting points around a circle;
+- displays progress messages in the NX information window;
+- and updates the NX model once the pattern is complete.
+
+**Used modules**
+- :mod:`nxsl.core.nx_handler`
+- :mod:`examples.snippets.string_art_circle`
+- :mod:`NXOpen` (native NX API)
+
+**Code**
+
+.. literalinclude:: ../../examples/ex002.py
+   :language: python
+   :linenos:
+   :caption: ex002.py
+
+**How to run**
+
+This example must be executed from NX through the main launcher.
+
+1. Open NX.
+2. Run the launcher script located at the root of the NXSL project (e.g. ``run_example.py``).
+3. When prompted, select the example file ``ex002.py``.
+4. The launcher imports and executes the script inside NX.
+
+**Expected output**
+
+- A *string art* pattern is drawn, connecting multiple points placed along a circle
+  of radius **30.0** at the origin *(0.0, 0.0, 0.0)*.
+- The operation is enclosed between two visible log messages:
+  ``... Starting string art ...`` and ``... String art completed ...``.
+- The pattern consists of **200 points** and connection step **2**, forming a
+  visually pleasing geometric figure.

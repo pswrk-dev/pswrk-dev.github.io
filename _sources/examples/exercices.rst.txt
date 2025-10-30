@@ -1,0 +1,113 @@
+.. |logo| image:: ../_static/icons/exercices.png
+   :height: 50px
+
+|logo| Exercises
+================
+
+This page lists suggested exercises and improvements for each example script.
+They can be used as **learning projects** or **incremental challenges** for students.
+
+
+-------------------------------------------------------------------------------
+
+00 – Hello World and Basic UI
+-----------------------------
+
++--------------+--------------------------------------------------------+
+| Difficulty   | Description                                            |
++==============+========================================================+
+|    `Easy`    | Display a personalized message using the current NX use|
+|              | name (``session.UserName``).                           |
++--------------+--------------------------------------------------------+
+|    `Easy`    | Add a *Cancel* button and handle the third response.   |
++--------------+--------------------------------------------------------+
+|`Intermediate`| Create a helper function ``ask_yes_no(question: str)`` |
+|              | that encapsulates the MessageBox logic.                |
++--------------+--------------------------------------------------------+
+|`Intermediate`| Request a text input from the user and display it back.|
++--------------+--------------------------------------------------------+
+|  `Advanced`  | Create an interactive menu using ``UF.Ui.DisplayMenu`` |
+|              | to select actions.                                     |
++--------------+--------------------------------------------------------+
+
+-------------------------------------------------------------------------------
+
+01 – Drawing a Square
+---------------------
+
++--------------+--------------------------------------------------------------+
+| Difficulty   | Description                                                  |
++==============+==============================================================+
+|    `Easy`    | Change the origin and size values to draw multiple squares.  |
++--------------+--------------------------------------------------------------+
+|`Intermediate`| Create a helper function that generates a pattern of squares |
+|              | with random positions or colors.                             |
++--------------+--------------------------------------------------------------+
+|  `Advanced`  | Use loops and transformations to build a grid of parametric  |
+|              | squares.                                                     |
++--------------+--------------------------------------------------------------+
+
+-------------------------------------------------------------------------------
+
+02 – String Art Circle
+----------------------
+
++--------------+--------------------------------------------------------------+
+| Difficulty   | Description                                                  |
++==============+==============================================================+
+|    `Easy`    | Modify the number of points or the gap to explore patterns.  |
++--------------+--------------------------------------------------------------+
+|`Intermediate`| Animate the pattern by varying parameters through iterations |
+|              | or time.                                                     |
++--------------+--------------------------------------------------------------+
+|  `Advanced`  | Combine multiple string art circles into a composite figure  |
+|              | (flower, spiral, etc.).                                      |
++--------------+--------------------------------------------------------------+
+
+-------------------------------------------------------------------------------
+
+03 – Curve and Point Analysis
+-----------------------------
+
++--------------+--------------------------------------------------------------+
+| Difficulty   | Description                                                  |
++==============+==============================================================+
+|    `Easy`    | Change spline control points and observe behavior.           |
++--------------+--------------------------------------------------------------+
+|`Intermediate`| Display curvature or tangent direction at the selected point.|
++--------------+--------------------------------------------------------------+
+|  `Advanced`  | Build a dynamic construction where the reference point moves |
+|              | along the curve interactively.                               |
++--------------+--------------------------------------------------------------+
+
+-------------------------------------------------------------------------------
+
+04 – Surface Through Curves
+---------------------------
+
++--------------+--------------------------------------------------------------+
+| Difficulty   | Description                                                  |
++==============+==============================================================+
+|    `Easy`    | Modify the number of sections or their radius variation.     |
++--------------+--------------------------------------------------------------+
+|`Intermediate`| Change the color or transparency based on section index.     |
++--------------+--------------------------------------------------------------+
+|  `Advanced`  | Replace the linear radius variation with a mathematical      |
+|              | function (sinus, exponential, etc.).                         |
++--------------+--------------------------------------------------------------+
+
+-------------------------------------------------------------------------------
+
+05 – Koch Fractal Line
+---------------------------------
+
++--------------+--------------------------------------------------------------+
+| Difficulty   | Description                                                  |
++==============+==============================================================+
+|    `Easy`    | Adjust recursion level or segment length.                    |
++--------------+--------------------------------------------------------------+
+|`Intermediate`| Generate multiple Koch curves at different scales.           |
++--------------+--------------------------------------------------------------+
+|  `Advanced`  | Build a full Koch snowflake by joining three lines.          |
++--------------+--------------------------------------------------------------+
+

@@ -1,0 +1,48 @@
+05 – Koch Fractal Line
+======================
+
+**Goal**  
+This example demonstrates how to generate and visualize a Koch fractal line in NX using
+recursive geometric construction.
+
+**Description**  
+The script:
+- initializes the NX environment through :class:`~nxsl.core.nx_handler.NXHandler`;
+- defines a straight line between two points;
+- recursively subdivides and rotates each segment to form a Koch curve;
+- draws all resulting line segments in the NX modeling window;
+- and applies a visual style for better clarity.
+
+**Used modules**
+- :mod:`nxsl.core.nx_handler`
+- :mod:`nxsl.tools.display_utils`
+- :mod:`examples.snippets.koch_line`
+- :mod:`NXOpen` (native NX API)
+
+**Code**
+
+.. literalinclude:: ../../examples/ex005.py
+   :language: python
+   :linenos:
+   :caption: ex005.py
+
+**How to run**
+
+This example must be executed from NX through the main launcher.
+
+1. Open NX.
+2. Run the launcher script located at the root of the NXSL project (e.g. ``run_example.py``).
+3. When prompted, select the example file ``ex005.py``.
+4. The launcher imports and executes the script inside NX.
+
+**Expected output**
+
+- A blue fractal polyline is created along the X-axis.
+- The line progressively develops the typical Koch snowflake pattern as recursion increases.
+- The maximum recursion depth is **6**, beyond which the number of segments becomes too large.
+
+**Key concepts**
+- Recursive geometric generation.
+- Segment subdivision and rotation.
+- Line creation and display customization in NX.
+

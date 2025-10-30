@@ -1,0 +1,16 @@
+.. |logo| image:: ../_static/icons/core.png
+   :height: 50px
+
+|logo| Core Module
+==================
+
+This module provides core functionalities for NXOpen integration and session management.
+
+The **core** package provides access to the NX session and environment.
+It includes utilities for initializing and managing NXOpen sessions, 
+handling parts, and interacting with the main application framework.
+
+.. automodule:: nxsl.core.nx_handler
+   :members:
+   :undoc-members:
+   :show-inheritance:

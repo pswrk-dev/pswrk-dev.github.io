@@ -1,0 +1,46 @@
+00 – Hello World!
+=================
+
+**Goal**  
+This first example demonstrates how to use the :class:`~nxsl.core.nx_handler.NXHandler`
+and the user interface manager to display messages and dialog boxes in Siemens NX.
+
+**Description**  
+The script:
+
+- initializes the NX environment via :class:`~nxsl.core.nx_handler.NXHandler`;
+- writes "Hello World!" in the NX Listing Window;
+- displays a popup message box with a Yes/No question;
+- shows a confirmation message based on the user’s answer.
+
+**Used modules**
+- :mod:`nxsl.core.nx_handler`
+- :mod:`NXOpen` (native NX API)
+
+**Code**
+
+.. literalinclude:: ../../examples/ex000.py
+   :language: python
+   :linenos:
+   :caption: ex000.py
+
+**How to run**
+
+This example must be executed from NX through the main launcher.
+
+1. Open NX.
+2. Run the launcher script located at the root of the NXSL project (e.g. ``run_example.py``).
+3. When prompted, select the example file ``ex000.py``.
+4. The launcher will import and execute the script inside NX.
+
+**Expected output**
+
+- The NX Listing Window displays:
+
+::
+
+    Hello World!
+
+- A popup message box appears asking “Can you hear me?”.  
+  Click **YES** or **NO**, and a confirmation dialog appears with your choice.
+

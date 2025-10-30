@@ -1,0 +1,19 @@
+.. |logo| image:: ../_static/icons/snippets.png
+   :height: 50px
+
+|logo| Code Snippets
+====================
+
+Reusable functions and utilities for examples.
+
+.. automodule:: examples.snippets.koch_line
+   :members:
+   :undoc-members:
+
+.. automodule:: examples.snippets.square
+   :members:
+   :undoc-members:
+
+.. automodule:: examples.snippets.string_art_circle
+   :members:
+   :undoc-members:   

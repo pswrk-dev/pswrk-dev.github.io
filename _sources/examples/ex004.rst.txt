@@ -1,0 +1,51 @@
+04 – Surface Through Curve Sections
+===================================
+
+**Goal**  
+This example demonstrates how to create a surface by generating several circular arcs
+perpendicular to a spline and connecting them through curves.
+
+**Description**  
+The script:
+- initializes the NX environment with :class:`~nxsl.core.nx_handler.NXHandler`;
+- defines a 3D spline that acts as a *centerline*;
+- computes local geometric properties (point, normal, binormal) along the curve;
+- generates multiple arcs oriented around the spline;
+- creates a smooth surface through all the arcs using NX geometry utilities;
+- and applies colors and transparency to enhance visualization.
+
+**Used modules**
+- :mod:`nxsl.core.nx_handler`
+- :mod:`nxsl.tools.display_utils`
+- :mod:`nxsl.tools.vector_utils`
+- :mod:`nxsl.tools.geometry_analysis`
+- :mod:`NXOpen` (native NX API)
+
+**Code**
+
+.. literalinclude:: ../../examples/ex004.py
+   :language: python
+   :linenos:
+   :caption: ex004.py
+
+**How to run**
+
+This example must be executed from NX through the main launcher.
+
+1. Open NX.
+2. Run the launcher script located at the root of the NXSL project (e.g. ``run_example.py``).
+3. When prompted, select the example file ``ex004.py``.
+4. The launcher imports and executes the script inside NX.
+
+**Expected output**
+
+- A red spline (**CenterLine_1**) is created in 3D space.
+- Five circular arcs (**Arc_01** to **Arc_05**) are generated along the spline’s length.
+- A cyan surface (**Surface**) is created through all arcs.
+- The surface appears semi-transparent, showing the underlying structure.
+
+**Key concepts**
+- Curve parameterization (using a normalized parameter ``u``).
+- Use of geometric frame vectors (tangent, normal, binormal).
+- Surface generation through multiple cross-sectional profiles.
+

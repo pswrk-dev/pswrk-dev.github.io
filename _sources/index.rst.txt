@@ -1,0 +1,43 @@
+NX-Script-Lab Documentation
+===========================
+
+Welcome to the **NX-Script-Lab** documentation.
+
+NX-Script-Lab is a Python library designed to simplify geometry creation, vector manipulation, and visualization using the NXOpen API (Siemens NX).
+
+The library is organized into several logical packages:
+
+- **core** — session and environment management.
+- **geom** — geometry creation and transformation utilities.
+- **tools** — mathematical, visualization, and NX helper utilities.
+- **ui** — user interface and interaction management.
+
+The project aims to simplify common automation tasks in the Siemens NX environment.
+
+
+Contents
+--------
+
+.. toctree::
+   :maxdepth: 2
+   :caption: 📦 Modules
+
+   modules/core
+   modules/geom
+   modules/tools
+   modules/ui
+
+.. toctree::
+   :maxdepth: 2
+   :caption: Examples
+
+   examples/index
+   examples/snippets
+   examples/exercices
+
+Indices and tables
+------------------
+
+* :ref:`genindex`
+* :ref:`modindex`
+* :ref:`search`

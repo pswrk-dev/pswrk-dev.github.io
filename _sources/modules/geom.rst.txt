@@ -1,0 +1,27 @@
+.. |logo| image:: ../_static/icons/geom.png
+   :height: 50px
+
+|logo| Geometry Module
+======================
+
+The **geom** package contains high-level tools for geometry creation
+and transformation using NXOpen.  
+It abstracts the low-level NX API calls into simple, reusable Python classes.
+
+- **geometry_builder** provides geometric creation utilities 
+  (points, lines, arcs, and basic shapes).
+- **transformation_builder** offers movement and rotation operations
+  (translation, point-to-point motion, angular motion, etc.).
+
+
+.. automodule:: nxsl.geom.geometry_builder
+   :members:
+   :undoc-members:
+   :show-inheritance:
+
+
+.. automodule:: nxsl.geom.transform_builder
+   :members:
+   :undoc-members:
+   :show-inheritance:
+
